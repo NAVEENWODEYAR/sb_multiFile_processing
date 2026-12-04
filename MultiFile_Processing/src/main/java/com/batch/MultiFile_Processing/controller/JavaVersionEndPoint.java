@@ -18,6 +18,7 @@ public class JavaVersionEndPoint {
 	
 	@ReadOperation
 	public String getVersion() {
+LOGGER.info("Java version using System.getProperty()");
 		LOOGER.info(getVersion());
 		return "JAVA VERSION: "+System.getProperty("java.version");
 	}
