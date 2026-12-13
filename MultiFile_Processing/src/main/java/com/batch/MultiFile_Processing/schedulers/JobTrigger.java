@@ -41,7 +41,7 @@ public class JobTrigger {
 
 	@Scheduled(cron = "0/30 * * ? * *")
 	void launchJobPeriodically() throws JobExecutionAlreadyRunningException, JobRestartException, JobInstanceAlreadyCompleteException, JobParametersInvalidException {
-		log.info("!@#$$%^&*()==>LAUNCHING JOB");
+		log.info("!@#$$%^&*()==>LAUNCHING CRON JOB");
 		JobParametersBuilder jobParameters = new JobParametersBuilder();
 		jobParameters.addDate("uniqueness", new Date());
 		JobExecution run = this.jobLauncher.run(job, jobParameters.toJobParameters());
